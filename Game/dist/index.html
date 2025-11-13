@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body>
+    
+    <div class="flex h-screen items-center justify-center bg-blue-950">
+    <div class="flex flex-col items-center gap-8">
+        <h1 class="text-4xl font-bold text-white">Tic Tac Toe</h1>
+        <div class="grid grid-cols-3 gap-2 bg-blue-900 p-4 rounded-lg">
+            <button class="cell w-24 h-24 bg-gray-300 hover:bg-blue-400 text-2xl font-bold rounded-lg" data-index="0"></button>
+            <button class="cell w-24 h-24 bg-gray-300 hover:bg-blue-400 text-2xl font-bold rounded-lg" data-index="1"></button>
+            <button class="cell w-24 h-24 bg-gray-300 hover:bg-blue-400 text-2xl font-bold rounded-lg" data-index="2"></button>
+            <button class="cell w-24 h-24 bg-gray-300 hover:bg-blue-400 text-2xl font-bold rounded-lg" data-index="3"></button>
+            <button class="cell w-24 h-24 bg-gray-300 hover:bg-blue-400 text-2xl font-bold rounded-lg" data-index="4"></button>
+            <button class="cell w-24 h-24 bg-gray-300 hover:bg-blue-400 text-2xl font-bold rounded-lg" data-index="5"></button>
+            <button class="cell w-24 h-24 bg-gray-300 hover:bg-blue-400 text-2xl font-bold rounded-lg" data-index="6"></button>
+            <button class="cell w-24 h-24 bg-gray-300 hover:bg-blue-400 text-2xl font-bold rounded-lg" data-index="7"></button>
+            <button class="cell w-24 h-24 bg-gray-300 hover:bg-blue-400 text-2xl font-bold rounded-lg" data-index="8"></button>
+        </div>
+        <div class="text-white text-2xl font-bold" id="status">Player X's Turn</div>
+        <button class="px-6 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg font-bold" id="reset">Reset Game</button>
+    </div>
+
+    <script src="scripy.js"> </script>
+</body>
+</html>
